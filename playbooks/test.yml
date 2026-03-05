@@ -1,0 +1,10 @@
+---
+- name: Template to test on WSL
+  hosts: "{{ host }}"
+  gather_facts: true
+  vars:
+    example_var: "{{ example_var }}"
+  tasks:
+    - name: Example task
+      ansible.builtin.debug:
+        msg: "{{ example_var }}"
